@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyGenie - AI-Powered Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>StudyGenie</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <button class="nav-btn active" data-section="dashboard">
+                    <span class="nav-text">Dashboard</span>
+                </button>
+                <button class="nav-btn" data-section="upload">
+                    <span class="nav-text">Upload</span>
+                </button>
+                <button class="nav-btn" data-section="quiz">
+                    <span class="nav-text">Quiz</span>
+                </button>
+                <button class="nav-btn" data-section="flashcards">
+                    <span class="nav-text">Flashcards</span>
+                </button>
+                <button class="nav-btn" data-section="progress">
+                    <span class="nav-text">Progress</span>
+                </button>
+                <button class="nav-btn" data-section="tutor">
+                    <span class="nav-text">AI Tutor</span>
+                </button>
+            </nav>
+
+            <div class="header-actions">
+                <select class="form-control language-selector" id="languageSelector">
+                    <option value="english">English</option>
+                    <option value="hindi">हिंदी</option>
+                    <option value="marathi">मराठी</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <h2>Dashboard</h2>
+                <p class="section-subtitle">Welcome back! Here's your learning progress overview.</p>
+            </div>
+
+            <div class="dashboard-grid">
+                <!-- Stats Cards -->
+                <div class="stats-row">
+                    <div class="card stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-content">
+                            <h3 class="stat-number">12</h3>
+                            <p class="stat-label">Day Streak</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card stat-card">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-content">
+                            <h3 class="stat-number">78%</h3>
+                            <p class="stat-label">Accuracy</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card stat-card">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-content">
+                            <h3 class="stat-number">85</h3>
+                            <p class="stat-label">Minutes Today</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-content">
+                            <h3 class="stat-number">1,247</h3>
+                            <p class="stat-label">Questions Solved</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weekly Progress -->
+                <div class="card progress-card">
+                    <h3>Weekly Progress</h3>
+                    <div class="progress-info">
+                        <span>285 / 420 minutes</span>
+                        <span>68%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 68%"></div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="card activity-card">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">📝</div>
+                            <div class="activity-content">
+                                <p>Completed Newton's Laws Quiz</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🎯</div>
+                            <div class="activity-content">
+                                <p>Studied 15 flashcards</p>
+                                <span class="activity-time">4 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📄</div>
+                            <div class="activity-content">
+                                <p>Uploaded Chemistry notes</p>
+                                <span class="activity-time">1 day ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subject Performance -->
+                <div class="card subjects-card">
+                    <h3>Subject Performance</h3>
+                    <div class="subject-list">
+                        <div class="subject-item">
+                            <span class="subject-name">Physics</span>
+                            <div class="subject-progress">
+                                <div class="progress-bar small">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                                <span class="subject-score">85%</span>
+                            </div>
+                        </div>
+                        <div class="subject-item">
+                            <span class="subject-name">Mathematics</span>
+                            <div class="subject-progress">
+                                <div class="progress-bar small">
+                                    <div class="progress-fill" style="width: 72%"></div>
+                                </div>
+                                <span class="subject-score">72%</span>
+                            </div>
+                        </div>
+                        <div class="subject-item">
+                            <span class="subject-name">Chemistry</span>
+                            <div class="subject-progress">
+                                <div class="progress-bar small">
+                                    <div class="progress-fill" style="width: 58%"></div>
+                                </div>
+                                <span class="subject-score">58%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section id="upload" class="section">
+            <div class="section-header">
+                <h2>Upload Documents</h2>
+                <p class="section-subtitle">Upload your study materials to generate quizzes and flashcards.</p>
+            </div>
+
+            <div class="upload-container">
+                <!-- Upload Area -->
+                <div class="card upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-icon">📁</div>
+                        <h3>Drag & Drop Files Here</h3>
+                        <p>Or click to browse files</p>
+                        <button class="btn btn--primary">Choose Files</button>
+                    </div>
+                </div>
+
+                <!-- Document List -->
+                <div class="documents-list">
+                    <h3>Your Documents</h3>
+                    <div class="document-item card">
+                        <div class="document-info">
+                            <div class="document-icon">📄</div>
+                            <div class="document-details">
+                                <h4>Physics - Newton's Laws</h4>
+                                <p>PDF • 12 pages • Uploaded Aug 20, 2025</p>
+                            </div>
+                        </div>
+                        <div class="document-status">
+                            <span class="status status--success">Processed</span>
+                            <button class="btn btn--sm btn--secondary">Generate Quiz</button>
+                        </div>
+                    </div>
+
+                    <div class="document-item card">
+                        <div class="document-info">
+                            <div class="document-icon">📄</div>
+                            <div class="document-details">
+                                <h4>गणित - त्रिकोणमिति</h4>
+                                <p>PDF • 8 pages • Uploaded Aug 19, 2025</p>
+                            </div>
+                        </div>
+                        <div class="document-status">
+                            <span class="status status--success">Processed</span>
+                            <button class="btn btn--sm btn--secondary">Generate Quiz</button>
+                        </div>
+                    </div>
+
+                    <div class="document-item card">
+                        <div class="document-info">
+                            <div class="document-icon">🖼️</div>
+                            <div class="document-details">
+                                <h4>रसायनशास्त्र - अम्ल आणि क्षार</h4>
+                                <p>Image • 5 pages • Uploaded Aug 18, 2025</p>
+                            </div>
+                        </div>
+                        <div class="document-status">
+                            <span class="status status--warning">Processing</span>
+                            <div class="processing-spinner"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="section">
+            <div class="section-header">
+                <h2>Take Quiz</h2>
+                <p class="section-subtitle">Test your knowledge with AI-generated quizzes.</p>
+            </div>
+
+            <div class="quiz-container">
+                <!-- Quiz Selection -->
+                <div class="quiz-selection" id="quizSelection">
+                    <div class="quiz-item card">
+                        <div class="quiz-info">
+                            <h3>Newton's Laws Quiz</h3>
+                            <div class="quiz-meta">
+                                <span class="quiz-duration">⏱️ 10 minutes</span>
+                                <span class="quiz-difficulty">📊 Medium</span>
+                                <span class="quiz-questions">❓ 3 questions</span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary start-quiz-btn" data-quiz="1">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Quiz Interface -->
+                <div class="quiz-interface hidden" id="quizInterface">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <span class="question-counter">Question 1 of 3</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="quizProgress" style="width: 33%"></div>
+                            </div>
+                        </div>
+                        <div class="quiz-timer">⏱️ <span id="quizTimer">10:00</span></div>
+                    </div>
+
+                    <div class="question-card card">
+                        <div class="question-content">
+                            <h3 class="question-text" id="questionText">What is Newton's First Law of Motion?</h3>
+                            <div class="question-options" id="questionOptions">
+                                <!-- Options will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        <div class="question-actions">
+                            <button class="btn btn--secondary" id="prevQuestion">Previous</button>
+                            <button class="btn btn--primary" id="nextQuestion">Next</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-explanation card hidden" id="quizExplanation">
+                        <h4>Explanation</h4>
+                        <p id="explanationText"></p>
+                        <button class="btn btn--primary" id="continueQuiz">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Quiz Results -->
+                <div class="quiz-results hidden card" id="quizResults">
+                    <h3>Quiz Complete!</h3>
+                    <div class="results-summary">
+                        <div class="result-stat">
+                            <span class="result-number" id="finalScore">0</span>
+                            <span class="result-label">Score</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="result-number" id="correctAnswers">0/3</span>
+                            <span class="result-label">Correct</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="result-number" id="timeSpent">0:00</span>
+                            <span class="result-label">Time</span>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary" id="retakeQuiz">Take Another Quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flashcards Section -->
+        <section id="flashcards" class="section">
+            <div class="section-header">
+                <h2>Study Flashcards</h2>
+                <p class="section-subtitle">Review your flashcards with spaced repetition.</p>
+            </div>
+
+            <div class="flashcards-container">
+                <!-- Study Stats -->
+                <div class="study-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Cards Due</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Studied Today</span>
+                    </div>
+                </div>
+
+                <!-- Flashcard Interface -->
+                <div class="flashcard-interface" id="flashcardInterface">
+                    <div class="flashcard-container">
+                        <div class="flashcard" id="flashcard">
+                            <div class="flashcard-front active">
+                                <div class="card-content">
+                                    <h3 id="flashcardFront">Newton's First Law</h3>
+                                </div>
+                                <button class="flip-btn btn btn--secondary">Show Answer</button>
+                            </div>
+                            <div class="flashcard-back">
+                                <div class="card-content">
+                                    <p id="flashcardBack">An object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force.</p>
+                                </div>
+                                <div class="difficulty-buttons">
+                                    <button class="btn btn--outline difficulty-btn" data-difficulty="hard">Hard</button>
+                                    <button class="btn btn--secondary difficulty-btn" data-difficulty="medium">Good</button>
+                                    <button class="btn btn--primary difficulty-btn" data-difficulty="easy">Easy</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flashcard-progress">
+                        <span id="cardCounter">1 / 3</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="flashcardProgress" style="width: 33%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Study Complete -->
+                <div class="study-complete hidden card" id="studyComplete">
+                    <h3>Study Session Complete!</h3>
+                    <p>Great job! You've reviewed all due flashcards for today.</p>
+                    <div class="session-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="sessionCards">3</span>
+                            <span class="stat-label">Cards Studied</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="sessionAccuracy">87%</span>
+                            <span class="stat-label">Average Rating</span>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary" id="restartStudy">Study More Cards</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progress" class="section">
+            <div class="section-header">
+                <h2>My Progress</h2>
+                <p class="section-subtitle">Track your learning journey and performance analytics.</p>
+            </div>
+
+            <div class="progress-container">
+                <!-- Progress Overview -->
+                <div class="progress-overview">
+                    <div class="card overview-card">
+                        <h3>Study Streak</h3>
+                        <div class="streak-info">
+                            <span class="current-streak">12 days</span>
+                            <span class="longest-streak">Longest: 28 days</span>
+                        </div>
+                    </div>
+                    <div class="card overview-card">
+                        <h3>Total Study Time</h3>
+                        <div class="time-info">
+                            <span class="total-time">45 days</span>
+                            <span class="time-detail">Since you started</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts -->
+                <div class="charts-container">
+                    <div class="card chart-card">
+                        <h3>Daily Study Pattern</h3>
+                        <div class="chart-container" style="position: relative; height: 300px;">
+                            <canvas id="dailyChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="card chart-card">
+                        <h3>Subject Mastery</h3>
+                        <div class="chart-container" style="position: relative; height: 300px;">
+                            <canvas id="subjectChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="card achievements-card">
+                    <h3>Recent Achievements</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">🏆</div>
+                            <div class="achievement-content">
+                                <h4>Quiz Master</h4>
+                                <p>Scored 90%+ on 5 consecutive quizzes</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">🔥</div>
+                            <div class="achievement-content">
+                                <h4>Study Streak</h4>
+                                <p>Maintained a 12-day study streak</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">📚</div>
+                            <div class="achievement-content">
+                                <h4>Knowledge Seeker</h4>
+                                <p>Answered 1000+ questions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Tutor Section -->
+        <section id="tutor" class="section">
+            <div class="section-header">
+                <h2>AI Tutor</h2>
+                <p class="section-subtitle">Ask questions about your study materials and get instant help.</p>
+            </div>
+
+            <div class="tutor-container">
+                <div class="chat-interface card">
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message tutor-message">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-content">
+                                <p>Hello! I'm your AI tutor. I can help you understand concepts from your uploaded documents. What would you like to learn about today?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <div class="chat-input-container">
+                            <input type="text" class="form-control chat-input" id="chatInput" placeholder="Ask me anything about your study materials...">
+                            <button class="btn btn--primary send-btn" id="sendMessage">
+                                <span>Send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sample Questions -->
+                <div class="card sample-questions">
+                    <h3>Sample Questions</h3>
+                    <div class="sample-list">
+                        <button class="sample-question" data-question="Can you explain Newton's Third Law in simple terms?">
+                            Can you explain Newton's Third Law in simple terms?
+                        </button>
+                        <button class="sample-question" data-question="What are the key concepts in trigonometry?">
+                            What are the key concepts in trigonometry?
+                        </button>
+                        <button class="sample-question" data-question="How do acids and bases react with each other?">
+                            How do acids and bases react with each other?
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

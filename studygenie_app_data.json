@@ -1,0 +1,188 @@
+{
+  "sample_documents": [
+    {
+      "id": 1,
+      "title": "Physics - Newton's Laws",
+      "type": "PDF",
+      "pages": 12,
+      "uploaded": "2025-08-20",
+      "status": "processed",
+      "language": "English"
+    },
+    {
+      "id": 2,
+      "title": "गणित - त्रिकोणमिति (Mathematics - Trigonometry)",
+      "type": "PDF",
+      "pages": 8,
+      "uploaded": "2025-08-19",
+      "status": "processed",
+      "language": "Hindi"
+    },
+    {
+      "id": 3,
+      "title": "रसायनशास्त्र - अम्ल आणि क्षार (Chemistry - Acids and Bases)",
+      "type": "Image",
+      "pages": 5,
+      "uploaded": "2025-08-18",
+      "status": "processing",
+      "language": "Marathi"
+    }
+  ],
+  "generated_quizzes": [
+    {
+      "id": 1,
+      "title": "Newton's Laws Quiz",
+      "questions": [
+        {
+          "question": "What is Newton's First Law of Motion?",
+          "type": "mcq",
+          "options": [
+            "An object at rest stays at rest unless acted upon by a force",
+            "Force equals mass times acceleration",
+            "For every action there is an equal and opposite reaction",
+            "Energy cannot be created or destroyed"
+          ],
+          "correct": 0,
+          "explanation": "Newton's First Law states that an object at rest will remain at rest, and an object in motion will remain in motion at constant velocity, unless acted upon by an unbalanced force."
+        },
+        {
+          "question": "If a 10 kg object accelerates at 5 m/s², what is the applied force?",
+          "type": "mcq",
+          "options": [
+            "25 N",
+            "50 N",
+            "75 N",
+            "100 N"
+          ],
+          "correct": 1,
+          "explanation": "Using F = ma, Force = 10 kg × 5 m/s² = 50 N"
+        },
+        {
+          "question": "Newton's laws apply to all objects in the universe.",
+          "type": "true_false",
+          "correct": true,
+          "explanation": "Newton's laws are universal principles that apply to all objects with mass."
+        }
+      ],
+      "difficulty": "Medium",
+      "subject": "Physics",
+      "duration": "10 minutes"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": 1,
+      "front": "Newton's First Law",
+      "back": "An object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force.",
+      "subject": "Physics",
+      "difficulty": "Easy",
+      "next_review": "2025-08-22",
+      "review_count": 3,
+      "success_rate": 85
+    },
+    {
+      "id": 2,
+      "front": "F = ma",
+      "back": "Force equals mass times acceleration (Newton's Second Law)",
+      "subject": "Physics",
+      "difficulty": "Medium",
+      "next_review": "2025-08-23",
+      "review_count": 2,
+      "success_rate": 70
+    },
+    {
+      "id": 3,
+      "front": "त्रिकोणमितीय अनुपात (Trigonometric Ratios)",
+      "back": "sin θ = विरुद्ध/कर्ण, cos θ = आसन्न/कर्ण, tan θ = विरुद्ध/आसन्न",
+      "subject": "Mathematics",
+      "difficulty": "Medium",
+      "next_review": "2025-08-24",
+      "review_count": 1,
+      "success_rate": 60
+    }
+  ],
+  "user_progress": {
+    "total_study_days": 45,
+    "current_streak": 12,
+    "longest_streak": 28,
+    "total_questions_answered": 1247,
+    "accuracy_rate": 78,
+    "weak_subjects": [
+      "Chemistry",
+      "Advanced Mathematics"
+    ],
+    "strong_subjects": [
+      "Physics",
+      "Basic Mathematics"
+    ],
+    "study_time_today": 85,
+    "weekly_goal": 420,
+    "weekly_progress": 285
+  },
+  "study_analytics": {
+    "daily_stats": [
+      {
+        "date": "2025-08-15",
+        "minutes": 65,
+        "questions": 23,
+        "accuracy": 82
+      },
+      {
+        "date": "2025-08-16",
+        "minutes": 45,
+        "questions": 18,
+        "accuracy": 75
+      },
+      {
+        "date": "2025-08-17",
+        "minutes": 90,
+        "questions": 34,
+        "accuracy": 88
+      },
+      {
+        "date": "2025-08-18",
+        "minutes": 55,
+        "questions": 21,
+        "accuracy": 79
+      },
+      {
+        "date": "2025-08-19",
+        "minutes": 70,
+        "questions": 28,
+        "accuracy": 85
+      },
+      {
+        "date": "2025-08-20",
+        "minutes": 40,
+        "questions": 15,
+        "accuracy": 73
+      },
+      {
+        "date": "2025-08-21",
+        "minutes": 85,
+        "questions": 31,
+        "accuracy": 91
+      }
+    ],
+    "subject_performance": [
+      {
+        "subject": "Physics",
+        "mastery": 85,
+        "time_spent": 240,
+        "questions": 89
+      },
+      {
+        "subject": "Mathematics",
+        "mastery": 72,
+        "time_spent": 180,
+        "questions": 65
+      },
+      {
+        "subject": "Chemistry",
+        "mastery": 58,
+        "time_spent": 120,
+        "questions": 42
+      }
+    ]
+  }
+}
