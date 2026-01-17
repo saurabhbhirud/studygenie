@@ -1,0 +1,17 @@
+Feature,Development Effort (1-10),User Impact (1-10),Technical Complexity (1-10),Priority Score
+OCR Text Extraction,6,9,5,39
+Progress Dashboard,5,8,4,35
+Quiz Generation,7,10,6,33
+Spaced Repetition,8,9,8,28
+Mobile App,8,9,7,28
+AI Tutor (RAG),9,8,9,23
+Gamification,5,7,4,23
+Smart Question Papers,9,8,8,23
+Advanced Personalization,9,8,9,23
+Analytics Dashboard,7,7,6,21
+Multilingual Support,8,7,7,20
+Collaborative Features,6,6,5,18
+Offline Functionality,7,6,6,17
+Institutional Features,8,6,6,16
+API Integration,6,5,5,14
+Voice Interaction,9,5,8,11

@@ -1,0 +1,13 @@
+Category,Estimated Cost (USD),Type
+Development Team (6 months),180000,Personnel
+AI/ML Engineer (6 months),90000,Personnel
+DevOps Engineer (3 months),45000,Personnel
+UI/UX Designer (4 months),40000,Personnel
+OpenAI API Credits,5000,API/Services
+Cloud Infrastructure (AWS/GCP),12000,Infrastructure
+Database Hosting (PostgreSQL),6000,Infrastructure
+CDN and Storage,3600,Infrastructure
+Security and Compliance,8000,Security
+Testing and QA Tools,5000,Tools
+Monitoring and Analytics,4000,Tools
+Legal and Business,10000,Business

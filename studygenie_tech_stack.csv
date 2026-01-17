@@ -1,0 +1,21 @@
+Component,Technology,Priority,Complexity
+Frontend Framework,React.js/Next.js,High,Medium
+UI Library,Material-UI/Chakra UI,Medium,Low
+State Management,Redux Toolkit/Zustand,Medium,Medium
+Mobile Framework,React Native/Flutter,High,High
+Backend Framework,Node.js/Python FastAPI,High,High
+API Layer,GraphQL/REST,High,Medium
+Authentication,Firebase Auth/Auth0,High,Medium
+Real-time Communication,WebSocket/Socket.io,Medium,Medium
+AI Framework,LangChain,High,High
+LLM Integration,OpenAI GPT-4/Claude,High,Medium
+Vector Database,Pinecone/FAISS,High,High
+NLP Libraries,Hugging Face/spaCy,Medium,Medium
+Primary Database,PostgreSQL with pgvector,High,Medium
+Cache Layer,Redis,High,Low
+File Storage,AWS S3/Google Cloud,High,Low
+Analytics DB,ClickHouse/BigQuery,Low,Medium
+OCR Engine,Tesseract/Google Vision,High,Medium
+Document Processing,pdf2image/PyPDF2,High,Low
+Question Generation,Custom Transformers,High,High
+Spaced Repetition,FSRS Algorithm,High,High
